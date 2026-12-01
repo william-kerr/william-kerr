@@ -1,4 +1,4 @@
-Currently crafting a market visualization masterpiece to spot opportunity that others miss.
+Currently crafting a market visualization masterpiece to spot opportunity others miss.
 
 Past career highlights include:
 - 20+ years of experience in both startup and Fortune 500 environments
